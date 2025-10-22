@@ -11,5 +11,10 @@ public class Main {
             // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
             System.out.println("i = " + i);
         }
+        int j = 1;
+        int k = 2;
+        // j ist gleich 1
+        // k ist gleich 2
+        int l = j + k;
     }
 }
