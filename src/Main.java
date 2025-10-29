@@ -1,3 +1,5 @@
+import java.rmi.MarshalledObject;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
@@ -19,4 +21,6 @@ public class Main {
         System.out.println(l); // 3 wird angezeiget
         System.out.println(j + k); // 3 wird nochmal angezeiget
     }
+    System.out.println("Hallo from Mari Branch!");
+    int j = 10;
 }
